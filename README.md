@@ -155,7 +155,7 @@ An AI-driven mentorship and consultation mobile platform connecting mentees with
 
 ### 📱 AI Face Scanner — AI-Powered Facial Analysis Mobile App
 > **Stack:** Flutter · Dart · Riverpod · GoRouter · Supabase & Postgres · Hive DB & Secure Storage · Google Mobile Ads  
-> **Association:** Client Project 
+> **Association:** Personal Project 
 
 A high-performance cross-platform Flutter application delivering 6 core AI-powered facial analysis features, accurately translated from high-fidelity Figma design systems.
 
